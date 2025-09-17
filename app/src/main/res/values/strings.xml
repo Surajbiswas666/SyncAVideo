@@ -1,0 +1,47 @@
+<resources>
+
+    <string name="app_name">Sync AVideo</string>
+    <string name="sharedPrefsKey">SyncAVideoSharedPreferencesKey</string>
+    <string name="isFirstRunSharedPrefsKey">isFirstSyncAVideoRun</string>
+    <string name="nickSharedPrefsKey">nickSyncAVideoUser</string>
+    <string name="mediaSelectPathExtra">MEDIA_SELECT_EXTRA_PATH</string>
+    <string name="mediaSelectFileExtra">MEDIA_SELECT_EXTRA_FILE</string>
+
+    <string name="help"> <br> <p>USE OF Sync AVideo</p></br>
+        <br> <p>Both/All devices needs to be</p></br>
+        <br><p>connected to the same</p></br>
+        <br><p>Wifi/Hotspot.</p></br>
+    <p> <br>One device has to host</br></p>
+        <br><p>the audio/video and set </p></br>
+        <br> <p> a password which the clients will enter</p></br>
+        <br><p>while joining the host.</p></br>
+
+        <br><p>Click on the host name and then input the password.</p></br>
+        <br> <p>Best performance found in use of "WiFi Direct".</p></br>
+    </string>
+    <string name="privacy"><p><br>This app does not collect any</br></p>
+        <br><p>kind of user data or "ANY DATA" in that matter.</p></br>
+    <br></br></string>
+    <string name="contact">
+        <p><br>For any queries connect to:</br></p>
+        <p><br>E-mail: surajbiswas666@gmail.com</br></p>
+    </string>
+    <string name="AboutApp"><p><br>Sync AVideo</br></p>
+        <br><p>Sync as in doing something at the same time.</p></br>
+        <br><p>A stands for Audio</p></br>
+        <br><p>Video stands for video files.</p></br>
+        <br><p>Hence the name "Sync AVideo"</p> </br>
+        <br><p>The main purpose of this app is to play/stream</p></br>
+        <br><p>Audio and Video files between multiple android devices.</p></br>
+        <br><p>It is a lightweight app and can be easily kept in most</p></br>
+        <br><p>of the Android device</p></br>
+<br></br>
+        <br></br>
+        <br></br>
+
+
+<br><p>This app has been developed as the final</p></br>
+        <br><p>project for fulfilment of My BCA Degree.</p></br>
+
+        <br><p>This app is still under development for further features.</p></br></string>
+</resources>
